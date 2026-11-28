@@ -13,7 +13,6 @@ raster_rumble_pattern_table
         !word raster_rumble_pat_2
         !word raster_rumble_pat_3
         !word raster_rumble_pat_4
-        !word raster_rumble_pat_5
 
 raster_rumble_order_v1
         !byte 0, $00                  ; entry 0: pattern 0, transpose +0
@@ -33,7 +32,13 @@ raster_rumble_order_v1
 raster_rumble_order_v2
         !byte 3, $00                  ; entry 0: pattern 3, transpose +0
         !byte 4, $00                  ; entry 1: pattern 4, transpose +0
-        !byte 5, $00                  ; entry 2: pattern 5, transpose +0
+        !byte 4, $00                  ; entry 2: pattern 4, transpose +0
+        !byte 4, $01                  ; entry 3: pattern 4, transpose +1
+        !byte 4, $FE                  ; entry 4: pattern 4, transpose -2
+        !byte 4, $00                  ; entry 5: pattern 4, transpose +0
+        !byte 4, $00                  ; entry 6: pattern 4, transpose +0
+        !byte 4, $01                  ; entry 7: pattern 4, transpose +1
+        !byte 4, $FE                  ; entry 8: pattern 4, transpose -2
         !byte $FF, 0                    ; loop to entry 0
 
 raster_rumble_order_v3
@@ -117,29 +122,22 @@ raster_rumble_pat_3    ; silence
         !byte $60, 129                    ; rest, 129 ticks
         !byte $FF                       ; end of pattern
 
-raster_rumble_pat_4    ; lead 1
+raster_rumble_pat_4    ; acid
         !byte $61, 1                    ; instrument 1
-        !byte $39, 48                    ; A-4, 48 ticks
-        !byte $37, 24                    ; G-4, 24 ticks
-        !byte $34, 24                    ; E-4, 24 ticks
-        !byte $35, 72                    ; F-4, 72 ticks
-        !byte $34, 24                    ; E-4, 24 ticks
-        !byte $32, 48                    ; D-4, 48 ticks
-        !byte $35, 24                    ; F-4, 24 ticks
-        !byte $3A, 24                    ; A#4, 24 ticks
-        !byte $37, 96                    ; G-4, 96 ticks
-        !byte $FF                       ; end of pattern
-
-raster_rumble_pat_5    ; lead 2
-        !byte $61, 1                    ; instrument 1
-        !byte $39, 24                    ; A-4, 24 ticks
-        !byte $3C, 24                    ; C-5, 24 ticks
-        !byte $3A, 24                    ; A#4, 24 ticks
-        !byte $39, 24                    ; A-4, 24 ticks
-        !byte $37, 48                    ; G-4, 48 ticks
-        !byte $35, 24                    ; F-4, 24 ticks
-        !byte $34, 24                    ; E-4, 24 ticks
-        !byte $35, 48                    ; F-4, 48 ticks
-        !byte $32, 48                    ; D-4, 48 ticks
-        !byte $34, 96                    ; E-4, 96 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $39, 6                    ; A-4, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $30, 6                    ; C-4, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $39, 6                    ; A-4, 6 ticks
+        !byte $37, 6                    ; G-4, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $39, 6                    ; A-4, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $34, 6                    ; E-4, 6 ticks
+        !byte $2D, 6                    ; A-3, 6 ticks
+        !byte $3C, 6                    ; C-5, 6 ticks
+        !byte $39, 6                    ; A-4, 6 ticks
         !byte $FF                       ; end of pattern

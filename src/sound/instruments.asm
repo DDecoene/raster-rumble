@@ -4,7 +4,7 @@
 ;
 ; Instruments in this file:
 ;   $00  Grind bass
-;   $01  Ring lead
+;   $01  Acid lead
 ;   $02  Kick
 ;   $03  Clank
 ;   $04  Zap
@@ -15,17 +15,17 @@
 
 ; control register without the gate bit (waveform in bits 7-4)
 inst_wave
-        !byte $40, $14, $10, $80, $40, $40, $80, $10    ; 0-7
+        !byte $40, $40, $10, $80, $40, $40, $80, $10    ; 0-7
         !byte $80    ; 8-8
 
 ; attack / decay
 inst_ad
-        !byte $09, $2A, $09, $02, $07, $0B, $0C, $09    ; 0-7
+        !byte $09, $06, $09, $02, $07, $0B, $0C, $09    ; 0-7
         !byte $06    ; 8-8
 
 ; sustain / release
 inst_sr
-        !byte $40, $A0, $00, $00, $00, $80, $00, $00    ; 0-7
+        !byte $40, $00, $00, $00, $00, $80, $00, $00    ; 0-7
         !byte $00    ; 8-8
 
 ; start pulse width, low byte
@@ -35,22 +35,22 @@ inst_pw_lo
 
 ; start pulse width, high nibble
 inst_pw_hi
-        !byte $03, $08, $08, $08, $02, $04, $08, $08    ; 0-7
+        !byte $03, $02, $08, $08, $02, $04, $08, $08    ; 0-7
         !byte $08    ; 8-8
 
 ; pulse sweep per frame (signed)
 inst_pw_step
-        !byte $18, $00, $00, $00, $00, $1E, $00, $00    ; 0-7
+        !byte $18, $14, $00, $00, $00, $1E, $00, $00    ; 0-7
         !byte $00    ; 8-8
 
 ; sweep lower limit, pulse width / 16
 inst_pw_min
-        !byte $20, $20, $20, $20, $20, $20, $20, $20    ; 0-7
+        !byte $20, $10, $20, $20, $20, $20, $20, $20    ; 0-7
         !byte $20    ; 8-8
 
 ; sweep upper limit, pulse width / 16
 inst_pw_max
-        !byte $90, $E0, $E0, $E0, $E0, $80, $E0, $E0    ; 0-7
+        !byte $90, $A0, $E0, $E0, $E0, $80, $E0, $E0    ; 0-7
         !byte $E0    ; 8-8
 
 ; frames before the vibrato starts
@@ -60,7 +60,7 @@ inst_vib_delay
 
 ; vibrato width, 1/16 of the distance to the next semitone
 inst_vib_depth
-        !byte $00, $05, $00, $00, $00, $00, $00, $00    ; 0-7
+        !byte $00, $00, $00, $00, $00, $00, $00, $00    ; 0-7
         !byte $00    ; 8-8
 
 ; frames per half vibrato period
@@ -85,7 +85,7 @@ inst_drum_fall
 
 ; frames at the end of a note kept for the clean restart
 inst_release
-        !byte $02, $04, $02, $02, $02, $04, $02, $02    ; 0-7
+        !byte $02, $02, $02, $02, $02, $04, $02, $02    ; 0-7
         !byte $02    ; 8-8
 
 ; arpeggio: second offset in semitones (signed, 0 = a two-note arpeggio)
