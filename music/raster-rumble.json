@@ -157,8 +157,8 @@
   },
   {
    "name": "Snare",
-   "wave": 64,
-   "ad": 8,
+   "wave": 128,
+   "ad": 6,
    "sr": 0,
    "pw": 2048,
    "pwStep": 0,
