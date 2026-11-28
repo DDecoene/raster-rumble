@@ -23,22 +23,22 @@
    "slide": 0
   },
   {
-   "name": "Ring lead",
-   "wave": 20,
-   "ad": 42,
-   "sr": 160,
-   "pw": 2048,
-   "pwStep": 0,
-   "pwMin": 32,
-   "pwMax": 224,
+   "name": "Acid lead",
+   "wave": 64,
+   "ad": 6,
+   "sr": 0,
+   "pw": 512,
+   "pwStep": 20,
+   "pwMin": 16,
+   "pwMax": 160,
    "vibDelay": 24,
-   "vibDepth": 5,
+   "vibDepth": 0,
    "vibSpeed": 8,
    "arp": 0,
    "arp2": 0,
    "drumNoise": 0,
    "drumFall": 0,
-   "release": 4,
+   "release": 2,
    "slide": 0
   },
   {
@@ -157,8 +157,8 @@
   },
   {
    "name": "Snare",
-   "wave": 64,
-   "ad": 8,
+   "wave": 128,
+   "ad": 6,
    "sr": 0,
    "pw": 2048,
    "pwStep": 0,
@@ -451,7 +451,7 @@
     ]
    },
    {
-    "name": "lead 1",
+    "name": "acid",
     "events": [
      {
       "type": "inst",
@@ -459,107 +459,83 @@
      },
      {
       "type": "note",
-      "pitch": 57,
-      "length": 48
+      "pitch": 45,
+      "length": 6
      },
      {
       "type": "note",
-      "pitch": 55,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 52,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 53,
-      "length": 72
-     },
-     {
-      "type": "note",
-      "pitch": 52,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 50,
-      "length": 48
-     },
-     {
-      "type": "note",
-      "pitch": 53,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 58,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 55,
-      "length": 96
-     }
-    ]
-   },
-   {
-    "name": "lead 2",
-    "events": [
-     {
-      "type": "inst",
-      "instrument": 1
+      "pitch": 45,
+      "length": 6
      },
      {
       "type": "note",
       "pitch": 57,
-      "length": 24
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 45,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 48,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 45,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 57,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 55,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 45,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 45,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 57,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 45,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 52,
+      "length": 6
+     },
+     {
+      "type": "note",
+      "pitch": 45,
+      "length": 6
      },
      {
       "type": "note",
       "pitch": 60,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 58,
-      "length": 24
+      "length": 6
      },
      {
       "type": "note",
       "pitch": 57,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 55,
-      "length": 48
-     },
-     {
-      "type": "note",
-      "pitch": 53,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 52,
-      "length": 24
-     },
-     {
-      "type": "note",
-      "pitch": 53,
-      "length": 48
-     },
-     {
-      "type": "note",
-      "pitch": 50,
-      "length": 48
-     },
-     {
-      "type": "note",
-      "pitch": 52,
-      "length": 96
+      "length": 6
      }
     ]
    }
@@ -628,8 +604,32 @@
      "transpose": 0
     },
     {
-     "pattern": 5,
+     "pattern": 4,
      "transpose": 0
+    },
+    {
+     "pattern": 4,
+     "transpose": 1
+    },
+    {
+     "pattern": 4,
+     "transpose": -2
+    },
+    {
+     "pattern": 4,
+     "transpose": 0
+    },
+    {
+     "pattern": 4,
+     "transpose": 0
+    },
+    {
+     "pattern": 4,
+     "transpose": 1
+    },
+    {
+     "pattern": 4,
+     "transpose": -2
     },
     {
      "loop": 0
